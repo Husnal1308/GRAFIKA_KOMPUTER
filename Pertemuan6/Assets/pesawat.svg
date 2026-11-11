@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="300" height="120">
+  <title>Pesawat terbang (Mini Project - rotasi + translasi)</title>
+  <!-- Pesawat menghadap ke KANAN (+x). Pusat kanvas (150,60) -->
+  <polygon points="30,64 6,86 40,86 78,68" fill="#c62828"/>
+  <polygon points="28,50 14,8 50,8 86,50" fill="#e53935"/>
+  <path d="M 12,62 Q 12,44 40,44 L 238,44 Q 284,48 292,62 Q 284,76 238,80 L 40,80 Q 12,80 12,62 Z" fill="#eceff1"/>
+  <rect x="40" y="72" width="198" height="8" fill="#cfd8dc"/>
+  <rect x="40" y="60" width="200" height="5" fill="#e53935"/>
+  <polygon points="246,50 268,53 279,61 246,61" fill="#4fc3f7"/>
+  <circle cx="70" cy="53" r="4.5" fill="#4fc3f7"/>
+  <circle cx="94" cy="53" r="4.5" fill="#4fc3f7"/>
+  <circle cx="118" cy="53" r="4.5" fill="#4fc3f7"/>
+  <circle cx="142" cy="53" r="4.5" fill="#4fc3f7"/>
+  <circle cx="166" cy="53" r="4.5" fill="#4fc3f7"/>
+  <circle cx="190" cy="53" r="4.5" fill="#4fc3f7"/>
+  <circle cx="214" cy="53" r="4.5" fill="#4fc3f7"/>
+  <polygon points="120,66 178,66 140,112 100,112" fill="#1e88e5"/>
+  <polygon points="120,66 132,66 112,112 100,112" fill="#1565c0"/>
+  <ellipse cx="146" cy="100" rx="20" ry="8" fill="#78909c"/>
+</svg>

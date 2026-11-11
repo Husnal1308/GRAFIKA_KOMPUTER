@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Matahari (Mini Project - rotasi + scaling)</title>
+  <!-- Matahari. Pusat putar = tengah kanvas (100,100) -->
+  <polygon points="161.39,91.35 198,100 161.39,108.65" fill="#ffca28"/>
+  <polygon points="157.49,123.2 184.87,149 148.84,138.19" fill="#ffca28"/>
+  <polygon points="138.19,148.84 149,184.87 123.2,157.49" fill="#ffca28"/>
+  <polygon points="108.65,161.39 100,198 91.35,161.39" fill="#ffca28"/>
+  <polygon points="76.8,157.49 51,184.87 61.81,148.84" fill="#ffca28"/>
+  <polygon points="51.16,138.19 15.13,149 42.51,123.2" fill="#ffca28"/>
+  <polygon points="38.61,108.65 2,100 38.61,91.35" fill="#ffca28"/>
+  <polygon points="42.51,76.8 15.13,51 51.16,61.81" fill="#ffca28"/>
+  <polygon points="61.81,51.16 51,15.13 76.8,42.51" fill="#ffca28"/>
+  <polygon points="91.35,38.61 100,2 108.65,38.61" fill="#ffca28"/>
+  <polygon points="123.2,42.51 149,15.13 138.19,51.16" fill="#ffca28"/>
+  <polygon points="148.84,61.81 184.87,51 157.49,76.8" fill="#ffca28"/>
+  <circle cx="100" cy="100" r="56" fill="#ffb300"/>
+  <circle cx="100" cy="100" r="48" fill="#ffd54f"/>
+</svg>

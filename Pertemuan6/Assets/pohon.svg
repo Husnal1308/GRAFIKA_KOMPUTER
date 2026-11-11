@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 200" width="120" height="200">
+  <title>Pohon (Mini Project - latar)</title>
+  <!-- Pohon. Pusat kanvas (60,100). Pangkal batang y=196 -->
+  <rect x="52" y="110" width="16" height="86" fill="#795548"/>
+  <rect x="60" y="110" width="8" height="86" fill="#6d4c41"/>
+  <circle cx="34" cy="100" r="30" fill="#2e7d32"/>
+  <circle cx="86" cy="102" r="30" fill="#2e7d32"/>
+  <circle cx="60" cy="78" r="46" fill="#388e3c"/>
+  <circle cx="60" cy="56" r="34" fill="#43a047"/>
+  <circle cx="48" cy="44" r="12" fill="#66bb6a"/>
+</svg>

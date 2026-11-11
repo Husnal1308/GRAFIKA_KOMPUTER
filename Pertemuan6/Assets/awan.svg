@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100">
+  <title>Awan (Mini Project - translasi)</title>
+  <!-- Awan. Pusat kanvas (100,50) -->
+  <circle cx="58" cy="72" r="28" fill="#cfe3f7"/>
+  <circle cx="98" cy="56" r="38" fill="#cfe3f7"/>
+  <circle cx="146" cy="68" r="30" fill="#cfe3f7"/>
+  <ellipse cx="100" cy="78" rx="80" ry="20" fill="#cfe3f7"/>
+  <circle cx="58" cy="66" r="28" fill="#ffffff"/>
+  <circle cx="98" cy="50" r="38" fill="#ffffff"/>
+  <circle cx="146" cy="62" r="30" fill="#ffffff"/>
+  <ellipse cx="100" cy="72" rx="80" ry="20" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <title>Baling-baling kincir (Mini Project - rotasi)</title>
+  <!-- Baling-baling 4 sayap. Pusat putar = tengah kanvas (150,150) -->
+  <polygon points="184,156 296,156 296,188 184,188" fill="#fff8e1"/>
+  <polygon points="184,156 188,156 188,188 184,188" fill="#8d6e63"/>
+  <polygon points="210,156 214,156 214,188 210,188" fill="#8d6e63"/>
+  <polygon points="236,156 240,156 240,188 236,188" fill="#8d6e63"/>
+  <polygon points="262,156 266,156 266,188 262,188" fill="#8d6e63"/>
+  <polygon points="293,156 297,156 297,188 293,188" fill="#8d6e63"/>
+  <polygon points="184,186 296,186 296,190 184,190" fill="#8d6e63"/>
+  <polygon points="160,145.5 298,145.5 298,154.5 160,154.5" fill="#5d4037"/>
+  <polygon points="144,184 144,296 112,296 112,184" fill="#fff8e1"/>
+  <polygon points="144,184 144,188 112,188 112,184" fill="#8d6e63"/>
+  <polygon points="144,210 144,214 112,214 112,210" fill="#8d6e63"/>
+  <polygon points="144,236 144,240 112,240 112,236" fill="#8d6e63"/>
+  <polygon points="144,262 144,266 112,266 112,262" fill="#8d6e63"/>
+  <polygon points="144,293 144,297 112,297 112,293" fill="#8d6e63"/>
+  <polygon points="114,184 114,296 110,296 110,184" fill="#8d6e63"/>
+  <polygon points="154.5,160 154.5,298 145.5,298 145.5,160" fill="#5d4037"/>
+  <polygon points="116,144 4,144 4,112 116,112" fill="#fff8e1"/>
+  <polygon points="116,144 112,144 112,112 116,112" fill="#8d6e63"/>
+  <polygon points="90,144 86,144 86,112 90,112" fill="#8d6e63"/>
+  <polygon points="64,144 60,144 60,112 64,112" fill="#8d6e63"/>
+  <polygon points="38,144 34,144 34,112 38,112" fill="#8d6e63"/>
+  <polygon points="7,144 3,144 3,112 7,112" fill="#8d6e63"/>
+  <polygon points="116,114 4,114 4,110 116,110" fill="#8d6e63"/>
+  <polygon points="140,154.5 2,154.5 2,145.5 140,145.5" fill="#5d4037"/>
+  <polygon points="156,116 156,4 188,4 188,116" fill="#fff8e1"/>
+  <polygon points="156,116 156,112 188,112 188,116" fill="#8d6e63"/>
+  <polygon points="156,90 156,86 188,86 188,90" fill="#8d6e63"/>
+  <polygon points="156,64 156,60 188,60 188,64" fill="#8d6e63"/>
+  <polygon points="156,38 156,34 188,34 188,38" fill="#8d6e63"/>
+  <polygon points="156,7 156,3 188,3 188,7" fill="#8d6e63"/>
+  <polygon points="186,116 186,4 190,4 190,116" fill="#8d6e63"/>
+  <polygon points="145.5,140 145.5,2 154.5,2 154.5,140" fill="#5d4037"/>
+  <circle cx="150" cy="150" r="17" fill="#3e2723"/>
+  <circle cx="150" cy="150" r="8" fill="#d7ccc8"/>
+</svg>

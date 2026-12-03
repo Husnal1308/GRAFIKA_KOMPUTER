@@ -1,4 +1,5 @@
-# Praktikum Pertemuan 1
+# Praktikum Pertemuan 1 & 2
+==========> memuat pertemuan 1 teori dasar dan praktikum untuk pertemuan 2 <==========
 ## Soal 1: Variabel
 Kode: [Praktikum1.py](Praktikum1.py)
 

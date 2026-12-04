@@ -1,5 +1,9 @@
 # Praktikum Pertemuan 1 & 2
-==========> memuat pertemuan 1 teori dasar dan praktikum untuk pertemuan 2 <==========
+Memuat:
+1. Pertemuan 1: Pengantar Grafika Komputer
+2. Pertemuan 2: Dasar Pemrograman Python untuk Grafika Komputer
+
+Praktikum di bawah merupakan termasuk dalam praktikum pertemuan 2 yaitu Dasar Python untuk Grafika Komputer
 ## Soal 1: Variabel
 Kode: [Praktikum1.py](Praktikum1.py)
 
